@@ -30,3 +30,5 @@ Um diesen jetzt mit dem CCU Aktor JEQ1234567 zu verbinden muss einfach diese Zei
 Wenn jetzt auf der Harmony die Taste für diesen virtuelle Aktor gedrückt wird, löst das Script aus und setzt den Zustand von JEQ1234567 auf den gleichen Wert: Das Licht geht an.
 
 Die Script Engine kann noch mehr, wie zb Werte von Datenpunkten lesen/schreiben, CCU Variablen lesen/Schreiben , es gibt eine Zeitsteuerung und anderen Kram ..
+
+Hue Beispiel zum dimmen https://homematic-forum.de/forum/viewtopic.php?f=44&t=33848&start=420
