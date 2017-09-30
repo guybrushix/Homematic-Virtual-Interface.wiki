@@ -10,7 +10,9 @@ COMMAND - Kommando für die Gruppen etc
 Kommandos können aktuell sein:
 
 playlist = spielt eine Playlist ab (| getrennt der Name) !!!!! Aktuell werden nur Spotify Playlists unterstützt. Dort ist das Argument die Spotify URL Beispiel : playlist|spotify:user:spotify_germany:playlist:03l3m570mmicmtilPvSqTt
+
 say|text = Sagt den Text an (google Translate wird als Text2Speech benutzt
+
 autovolume = setzt die Lautstärke Zeitabhängig (siehe unten)
 
 Es können auch beliebige OnlineRadios (MP3 Streams) abgespielt werden. Dazu folgendes Kommando playlist|radio://blabla.m3u Das http:// (https://) der URL bitte durch radio:// ersetzen. Dadurch wird erkannt, das es sich um ein OnLine Radio handelt.
