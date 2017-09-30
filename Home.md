@@ -14,7 +14,7 @@ Aktuelle Plugins:
 
 - Logitech Harmony -> Aktivitäten sowie Devices können aus der CCU als HM-RC-19 gesteuert werden , und in anderer Richtig : Konfigurierbare Dimmer/Switches zur Nutzung auf den Logitech SmartHome Tasten und in Harmon Aktivitäten
 
-- LogicPlugin -> Scripts und Verknüpfungen zwischen virtuellen und HM Aktoren ( http://homematic-forum.de/forum/viewtop ... 56#p329856 )
+- LogicPlugin -> Scripts und Verknüpfungen zwischen virtuellen und HM Aktoren ( https://homematic-forum.de/forum/viewtopic.php?f=44&t=33848&p=329856#p329856 )
 
 - PhilipsTV-Ambilight -> kann das AmbiLight eines Philips TV als VIR-LG-RGBW-DIM ansprechen
 
